@@ -18,3 +18,5 @@ select * from books where category = 'technology' and price > 30 Or category = '
 
 -- 4th Que
 -- List all books where the author's name contains either 'son' or 'th' and where published afer march 2023
+
+select * from books where (author like '%son' and 'th') and  publication_date > '2023-03-30';
